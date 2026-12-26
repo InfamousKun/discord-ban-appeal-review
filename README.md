@@ -24,6 +24,12 @@ A skill for Claude. It works with pasted or exported text, so no bot is required
 
 Unzip `discord-ban-appeal-review.zip` into `~/.claude/skills/`.
 
+## What's new in 1.1.0
+
+- Reads text copied from Discord correctly, including grouped messages, server tags and edits
+- Checks whether a punishment step was skipped, separates member reports from logs, and avoids hinting at who reported
+- Output fits Discord: no tables, and long text is split at the 2,000-character limit
+
 ## Try it
 
 > Review this ban appeal. Here are the message and the logs.
